@@ -1,0 +1,322 @@
+[
+ {
+  "serial": "Q2000760",
+  "name": "HQ--CW9164",
+  "model": "CW9164",
+  "mac": "47:34:2c:d8:10:0f",
+  "networkId": "N-1001",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-06-04T16:42:45Z",
+  "geo": {
+   "lat": 40.40554551899215,
+   "lng": -3.703585788475866,
+   "address": "HQ-Main street 1"
+  }
+ },
+ {
+  "serial": "Q2001084",
+  "name": "HQ--MX67C",
+  "model": "MX67C",
+  "mac": "6c:a1:6c:ff:ca:ea",
+  "networkId": "N-1001",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-04-14T16:42:45Z",
+  "geo": {
+   "lat": 40.40739520665993,
+   "lng": -3.7139348996922408,
+   "address": "HQ-Main street 1"
+  }
+ },
+ {
+  "serial": "Q2001155",
+  "name": "HQ--MX68CW",
+  "model": "MX68CW",
+  "mac": "41:f3:54:87:d8:6c",
+  "networkId": "N-1001",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-03-04T16:42:45Z",
+  "geo": {
+   "lat": 40.427010607865434,
+   "lng": -3.6962052947160156,
+   "address": "HQ-Main street 1"
+  }
+ },
+ {
+  "serial": "Q2001648",
+  "name": "HQ--MR36",
+  "model": "MR36",
+  "mac": "1e:54:c2:01:c7:87",
+  "networkId": "N-1001",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-05-30T16:42:45Z",
+  "geo": {
+   "lat": 40.40820996915788,
+   "lng": -3.6959363398559937,
+   "address": "HQ-Main street 1"
+  }
+ },
+ {
+  "serial": "Q2001749",
+  "name": "STO-MX67C",
+  "model": "MX67C",
+  "mac": "26:ae:cb:a7:0f:8b",
+  "networkId": "N-1002",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-06-03T16:42:45Z",
+  "geo": {
+   "lat": 41.38702413824443,
+   "lng": 2.162832447908234,
+   "address": "Store-Barcelona street 1"
+  }
+ },
+ {
+  "serial": "Q2002385",
+  "name": "STO-MX67C",
+  "model": "MX67C",
+  "mac": "a8:e1:ab:dc:45:99",
+  "networkId": "N-1002",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-10-14T16:42:45Z",
+  "geo": {
+   "lat": 41.39152845073559,
+   "lng": 2.176411691820875,
+   "address": "Store-Barcelona street 1"
+  }
+ },
+ {
+  "serial": "Q2003201",
+  "name": "STO-MX67C",
+  "model": "MX67C",
+  "mac": "32:84:71:71:e4:bf",
+  "networkId": "N-1002",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-08-03T16:42:45Z",
+  "geo": {
+   "lat": 41.38592252834211,
+   "lng": 2.17578221950191,
+   "address": "Store-Barcelona street 1"
+  }
+ },
+ {
+  "serial": "Q2003558",
+  "name": "STO-GR62",
+  "model": "GR62",
+  "mac": "58:98:2b:44:a0:3c",
+  "networkId": "N-1002",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-01-06T16:42:45Z",
+  "geo": {
+   "lat": 41.37961520010142,
+   "lng": 2.1559217807332596,
+   "address": "Store-Barcelona street 1"
+  }
+ },
+ {
+  "serial": "Q2004214",
+  "name": "WAR-MX84",
+  "model": "MX84",
+  "mac": "67:92:63:11:76:56",
+  "networkId": "N-1003",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2024-10-17T16:42:45Z",
+  "geo": {
+   "lat": 37.370542445325775,
+   "lng": -5.994929734988505,
+   "address": "Warehouse-Sevilla street 1"
+  }
+ },
+ {
+  "serial": "Q2005055",
+  "name": "WAR-GR62",
+  "model": "GR62",
+  "mac": "5b:f3:a0:b5:6f:89",
+  "networkId": "N-1003",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-03-04T16:42:45Z",
+  "geo": {
+   "lat": 37.40698472436254,
+   "lng": -5.977175707659049,
+   "address": "Warehouse-Sevilla street 1"
+  }
+ },
+ {
+  "serial": "Q2005342",
+  "name": "WAR-MX84",
+  "model": "MX84",
+  "mac": "43:75:33:8a:78:dd",
+  "networkId": "N-1003",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-08-13T16:42:45Z",
+  "geo": {
+   "lat": 37.37694252856548,
+   "lng": -5.972498501670614,
+   "address": "Warehouse-Sevilla street 1"
+  }
+ },
+ {
+  "serial": "Q2006251",
+  "name": "WAR-MX84",
+  "model": "MX84",
+  "mac": "b9:e6:d3:55:5e:0b",
+  "networkId": "N-1003",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-05-02T16:42:45Z",
+  "geo": {
+   "lat": 37.3982108966573,
+   "lng": -5.978019098087654,
+   "address": "Warehouse-Sevilla street 1"
+  }
+ },
+ {
+  "serial": "Q2006740",
+  "name": "WAR-CW9164",
+  "model": "CW9164",
+  "mac": "dc:95:76:03:bf:60",
+  "networkId": "N-1003",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-07-13T16:42:45Z",
+  "geo": {
+   "lat": 37.40438648273961,
+   "lng": -5.987015745343341,
+   "address": "Warehouse-Sevilla street 1"
+  }
+ },
+ {
+  "serial": "Q2006913",
+  "name": "OFF-C9300-24U",
+  "model": "C9300-24U",
+  "mac": "54:e0:7c:14:44:33",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2024-11-29T16:42:45Z",
+  "geo": {
+   "lat": 39.47439766021256,
+   "lng": -0.36519353449411585,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2007032",
+  "name": "OFF-MR44",
+  "model": "MR44",
+  "mac": "e3:a6:d6:65:a6:75",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2024-07-02T16:42:45Z",
+  "geo": {
+   "lat": 39.45430531472151,
+   "lng": -0.3871887174433279,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2007862",
+  "name": "OFF-C9300-24U",
+  "model": "C9300-24U",
+  "mac": "e7:fd:7b:2a:06:d0",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-01-27T16:42:45Z",
+  "geo": {
+   "lat": 39.45520848007155,
+   "lng": -0.3844683828714304,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2008146",
+  "name": "OFF-MR46",
+  "model": "MR46",
+  "mac": "b0:e7:f8:3e:f0:95",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-06-02T16:42:45Z",
+  "geo": {
+   "lat": 39.47473805071358,
+   "lng": -0.36430384531220605,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2008304",
+  "name": "OFF-MV2",
+  "model": "MV2",
+  "mac": "15:a2:40:e1:85:bd",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2026-03-03T16:42:45Z",
+  "geo": {
+   "lat": 39.45810621447637,
+   "lng": -0.368014624752197,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2008742",
+  "name": "OFF-GR62",
+  "model": "GR62",
+  "mac": "06:91:b0:b3:9d:e4",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-02-10T16:42:45Z",
+  "geo": {
+   "lat": 39.45340394523612,
+   "lng": -0.36718586572176076,
+   "address": "Office-Valencia street 1"
+  }
+ },
+ {
+  "serial": "Q2009230",
+  "name": "OFF-C9300-24U",
+  "model": "C9300-24U",
+  "mac": "bf:08:84:53:1d:4a",
+  "networkId": "N-1004",
+  "organizationId": "579816",
+  "tags": [],
+  "firmware": "30.7",
+  "claimedAt": "2025-10-15T16:42:45Z",
+  "geo": {
+   "lat": 39.46834175871561,
+   "lng": -0.3685686782075473,
+   "address": "Office-Valencia street 1"
+  }
+ }
+]

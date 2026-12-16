@@ -1,0 +1,26 @@
+[
+ {
+  "ts": "2026-12-16T01:42:45Z",
+  "type": "Appliance power supply uplink down",
+  "text": "MX67C unreachable on Store-Barcelona",
+  "data": {
+   "sn": "Q2003201"
+  }
+ },
+ {
+  "ts": "2026-12-14T12:42:45Z",
+  "type": "Appliance power supply uplink down",
+  "text": "GR62 unreachable on Warehouse-Sevilla",
+  "data": {
+   "sn": "Q2005055"
+  }
+ },
+ {
+  "ts": "2026-12-16T11:42:45Z",
+  "type": "Appliance power supply uplink down",
+  "text": "CW9164 unreachable on Warehouse-Sevilla",
+  "data": {
+   "sn": "Q2006740"
+  }
+ }
+]

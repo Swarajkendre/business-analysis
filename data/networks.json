@@ -1,0 +1,60 @@
+[
+ {
+  "id": "N-1001",
+  "organizationId": "579816",
+  "name": "HQ-Main",
+  "timeZone": "Europe/Madrid",
+  "productTypes": [
+   "ap",
+   "switch",
+   "camera"
+  ],
+  "tags": [
+   "demo"
+  ],
+  "enabledVlans": true
+ },
+ {
+  "id": "N-1002",
+  "organizationId": "579816",
+  "name": "Store-Barcelona",
+  "timeZone": "Europe/Madrid",
+  "productTypes": [
+   "ap",
+   "mx"
+  ],
+  "tags": [
+   "demo"
+  ],
+  "enabledVlans": false
+ },
+ {
+  "id": "N-1003",
+  "organizationId": "579816",
+  "name": "Warehouse-Sevilla",
+  "timeZone": "Europe/Madrid",
+  "productTypes": [
+   "ap",
+   "switch"
+  ],
+  "tags": [
+   "demo"
+  ],
+  "enabledVlans": true
+ },
+ {
+  "id": "N-1004",
+  "organizationId": "579816",
+  "name": "Office-Valencia",
+  "timeZone": "Europe/Madrid",
+  "productTypes": [
+   "ap",
+   "mx",
+   "sensor"
+  ],
+  "tags": [
+   "demo"
+  ],
+  "enabledVlans": true
+ }
+]
