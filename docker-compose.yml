@@ -1,0 +1,68 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: meraki-pg
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-meraki}
+      POSTGRES_USER: ${PGUSER:-meraki}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-meraki}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # applied automatically on first boot only:
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./sql/views.sql:/docker-entrypoint-initdb.d/02_views.sql:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-meraki} -d ${PGDATABASE:-meraki}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  etl:
+    build: .
+    container_name: meraki-etl
+    command: ["python", "-m", "etl.pipeline", "--history-days", "14"]
+    env_file: .env
+    environment:
+      PGHOST: postgres
+      MERAKI_API_KEY: ${MERAKI_API_KEY}
+      MERAKI_ORG_ID: ${MERAKI_ORG_ID}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"          # one-shot; use `etl_schedule` for periodic runs
+
+  etl_schedule:
+    profiles: ["scheduled"]
+    build: .
+    container_name: meraki-etl-sched
+    command: >
+      sh -c 'while true; do python -m etl.pipeline; sleep ${ETL_INTERVAL_SECONDS:-1800}; done'
+    env_file: .env
+    environment:
+      PGHOST: postgres
+      MERAKI_API_KEY: ${MERAKI_API_KEY}
+      MERAKI_ORG_ID: ${MERAKI_ORG_ID}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    container_name: meraki-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      PGHOST: postgres
+      PGDATABASE: ${PGDATABASE:-meraki}
+      PGUSER: ${PGUSER:-meraki}
+      PGPASSWORD: ${PGPASSWORD:-meraki}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:
